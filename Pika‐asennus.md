@@ -6,6 +6,16 @@ Jos palvelinta ollaan asentamassa aimmin luotuun virtuaalikoneeseen, asennus voi
 ## Tarvittavien pakettien asennus
 ```shell
 sudo apt-get install postgres postgres-contrib
+```
+
+```shell
 sudo apt-get install nginx
+```
+
+```shell
 sudo apt install git
-sudo apt install 
+```
+
+```shell
+sudo apt install
+```
