@@ -19,7 +19,7 @@ Käynnistä kone uudelleen ja kirjaudu ensimmäisen käyttäjän tunnuksella.
 Asenna tarvittavat kirjastot:
 
 ```shell
-sudo apt-get install postgres postgres-contrib
+sudo apt-get install postgresql postgresql-contrib
 ```
 
 ```shell
