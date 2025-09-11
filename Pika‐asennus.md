@@ -16,7 +16,7 @@ Käynnistä kone uudelleen ja kirjaudu ensimmäisen käyttäjän tunnuksella.
 
 ## Tarvittavien pakettien asennus
 
-Assenna tarvittavat kirjastot.
+Asenna tarvittavat kirjastot:
 
 ```shell
 sudo apt-get install postgres postgres-contrib
@@ -39,7 +39,7 @@ apt install python3-venv
 ```
 ## Tietokannan luonti
 
-Aseta `postgres`-käyttäjän salasana
+Aseta `postgres`-käyttäjän salasana:
 ```shell
 sudo passwd postgres
 ```
@@ -48,7 +48,7 @@ Vaihda käyttäjäksi `postgres`
 sudo su postgres
 ```
 
-Käynnistä SQL-tulkki
+Käynnistä SQL-tulkki:
 ```shell
 psql
 ```
@@ -60,7 +60,7 @@ ALTER DATABASE varasto OWNER TO stockuser;
 GRANT ALL PRIVILEGES ON DATABASE varasto TO postgres;
 ```
 
-Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi
+Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi:
 ```shell
 \q
 exit
@@ -70,20 +70,24 @@ exit
 
 Varmista, että olet ensimmäisenä käyttäjänä (`mikav`) kotihakemistossa.
 
-Koloonaa **Githubista** sovelluksen repositorio
+Koloonaa **Githubista** sovelluksen repositorio:
 ```shell
 git clone https://github.com/dildorababaerova/varasto
 ```
 
-Siirry `varasto`-hakemistoon.
+Siirry `varasto`-hakemistoon:
 ```shell
 cd varasto
 ```
 
 ## Virtuaaliympäristön luonti
-Luo Python-virtuaaliympäristö
+Luo Python-virtuaaliympäristö:
 ```shell
 python3 -m venv .venv
+```
+Aktivoi virtuaaliympäristö:
+```shell
+source .venv/bin/activate
 ```
 ## Migraatio
 
