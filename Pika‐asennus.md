@@ -28,9 +28,27 @@ sudo apt install git
 ```
 
 ```shell
-sudo apt install
+sudo apt install python3-pip
+```
+
+```shell
+apt install python3-venv
 ```
 ## Tietokannan luonti
+
+Aseta postgres-käyttäjän salasana
+```shell
+sudo passwd postgres
+```
+Vaihda käyttäjäksi postgres
+```shell
+sudo su postgres
+```
+
+Käynnistä SQL-tulkki
+```shell
+psql
+```
 
 ## Repositorion kloonaus
 
