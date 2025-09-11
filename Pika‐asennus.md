@@ -89,7 +89,9 @@ Aktivoi virtuaaliympäristö:
 ```shell
 source .venv/bin/activate
 ```
-## Migraatio
+## Django
+Asenna Django:
+```shell
 
 ## Staattiset elementit
 
