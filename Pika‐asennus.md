@@ -35,7 +35,7 @@ sudo apt install python3-pip
 ```
 
 ```shell
-apt install python3-venv
+sudo apt install python3-venv
 ```
 ## Tietokannan luonti
 
