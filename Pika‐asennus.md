@@ -200,7 +200,6 @@ Muokkaa oletussivun lataus `location /` muotoon:
 ```shell
         # Redirect home to Gunicorn server's socket defined in etc/systemd/system/gunicorn.sock
 	location / {
-        	include proxy_params;
         	proxy_pass http://unix:/run/gunicorn.sock;
     	}
 
