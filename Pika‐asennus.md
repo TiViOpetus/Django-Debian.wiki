@@ -190,6 +190,12 @@ WantedBy=multi-user.target
 ```
 Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
+Tee symbolinen linkki soketille
+
+```shell
+sudo systemctl enable --now gunicorn.socket
+```
+
 # NGINX-konfiguraatio
 Siirry hakemistoon `/etc/nginx/sites-enabled/`:
 ```shell
