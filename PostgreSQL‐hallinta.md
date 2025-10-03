@@ -69,4 +69,5 @@ Tietokantojen taulujen suunnitteluun ja luontiskriptien tekemiseen voi käyttä�
 
 <img width="1009" height="613" alt="image" src="https://github.com/user-attachments/assets/1fc8a09d-140a-4800-8e5d-1679e2201fa5" />
 
-
+# Tietokantaraportointi
+Tietokantoihin tallennetusta tidosta saadaan muodostettua erilaisia raportteja kyselyiden (query) avulla. Toistuvaan raportointiin tarvittavat kyselyta tallennetaan näkyminä (view) tietokantaan. Aikaisemmin käytettiin erilaisia raporttigeneraattoreita paperitulosteiden luomiseen. Nykyisin tehdään yleensä tiedonsiirto johonkin laskentatyökaluun, kuten Exceliin.
