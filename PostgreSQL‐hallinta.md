@@ -63,3 +63,10 @@ Tietokantojen käsittelyä ja datan syöttämistä varten asennetaan **DBeaver C
 3. Poista alkuperäiset linkit, mutta jätä lisenssitiedosto
 4. Lisää ladattu ajuri (se kannattaa kopioida omaan hakemistoon, esim. `C:\JDBC`
 Tallenna asetukset ja testaa yhteyden toiminta.
+
+# SQL Power Architect
+Tietokantojen taulujen suunnitteluun ja luontiskriptien tekemiseen voi käyttää SQL Power Architect -sovellusta. Sen voi ladata [Best of BI:n sivustota](https://bestofbi.com/architect-download/). Seuraavassa kuvassa on sovelluksen avulla suunniteltu laiterekisteri.
+
+<img width="1009" height="613" alt="image" src="https://github.com/user-attachments/assets/1fc8a09d-140a-4800-8e5d-1679e2201fa5" />
+
+
